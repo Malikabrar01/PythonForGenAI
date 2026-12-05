@@ -1,0 +1,29 @@
+Random     :- random no generator
+    random()    ->generates a random fraction between 0 and 1
+    randint()   -> generates a random no between a and b
+    choice(seq) -> random no from seq
+    shuffle(seq)->shuffles list in-place
+    sample(seq,k)->select k unique elements
+
+
+Math       :- Mathematical functions
+    sqrt()
+    pow(x,y)
+    factorial(n)
+    ceil(x)/floor(x)
+    pi,e
+
+
+
+Date Time  :- Date and time manipulation
+    datetime.now()                  ->current date and time
+    datetime.strptime()             ->convert string to datetime
+    datetime.strftime()             ->format datetime to string
+    timedelta(days,hours, ...)      ->add or subtract time
+
+
+Requests   :- Sending http requests
+    requests.get(url)
+    response.text
+    response.json()
+    respons.status_code
