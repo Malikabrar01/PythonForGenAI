@@ -19,7 +19,7 @@ class car(vehicle):
         self.model=model
     def description(self):
         parent_description=super().description()
-        return f"\nparent description :\n{parent_description}  \nchild description \ncar brand:{self.brand}\ncar model {self.model}\nyear:{self.year}"
+        return f"\nparent description :\n {parent_description}  \nchild description \ncar brand:{self.brand}\ncar model {self.model}\nyear:{self.year}"
     def startEngine(self):
         return f"{self.brand} {self.model} started with push button"
 

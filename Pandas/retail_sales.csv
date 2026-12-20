@@ -1,0 +1,201 @@
+order_id,date,customer,city,product,category,quantity,payment_method,rating
+ORD1061,2026-01-02,Priya,Hyderabad,,Clothing,4,Debit Card,3.0
+ORD1199,2026-01-02,Anjali,Chennai,Jeans,Clothing,4,Debit Card,2.0
+ORD1124,2026-01-05,Meera,Mumbai,Headphones,Electronics,4,Net Banking,3.0
+ORD1094,2026-01-09,Arjun,Jaipur,Mixer Grinder,Home,5,Credit Card,3.0
+ORD1145,2026-01-13,Priya,Kolkata,Headphones,Electronics,3,Net Banking,5.0
+ORD1049,2026-01-14,Sneha,Mumbai,Sneakers,Footwear,4,UPI,4.0
+ORD1089,2026-01-15,Anjali,Chennai,Novel,Books,5,Debit Card,4.0
+ORD1129,2026-01-15,Neha,Pune,Mixer Grinder,Home,4,Net Banking,5.0
+ORD1007,2026-01-21,Rohan,Mumbai,T-Shirt,Clothing,3,Debit Card,3.0
+ORD1043,2026-01-21,Divya,Delhi,T-Shirt,Clothing,2,Credit Card,3.0
+ORD1025,2026-01-22,Sneha,Delhi,Mixer Grinder,Home,2,Debit Card,4.0
+ORD1106,2026-01-28,Rahul,Pune,Sneakers,Footwear,5,Debit Card,5.0
+ORD1158,2026-01-28,Aarav,Kolkata,Mixer Grinder,Home,5,Credit Card,2.0
+ORD1143,2026-01-29,Arjun,Hyderabad,Laptop,Electronics,1,UPI,4.0
+ORD1111,2026-02-02,Priya,Delhi,Notebook,Stationery,3,Cash on Delivery,
+ORD1057,2026-02-04,Arjun,Hyderabad,Smartphone,Electronics,3,Cash on Delivery,
+ORD1119,2026-02-04,Aarav,Jaipur,Novel,Books,1,Net Banking,4.0
+ORD1144,2026-02-05,Arjun,Chennai,Smartphone,Electronics,1,Debit Card,4.0
+ORD1087,2026-02-10,Sneha,Kolkata,Cookbook,Books,5,Cash on Delivery,4.0
+ORD1105,2026-02-10,Rohan,Pune,Novel,Books,1,Debit Card,4.0
+ORD1131,2026-02-11,Rohan,Hyderabad,Jeans,Clothing,2,Net Banking,4.0
+ORD1068,2026-02-13,Neha,Jaipur,Smartphone,Electronics,4,Debit Card,3.0
+ORD1160,2026-02-13,Neha,Chennai,Novel,Books,5,Debit Card,5.0
+ORD1154,2026-02-14,Amit,Jaipur,Water Bottle,Home,2,Credit Card,5.0
+ORD1112,2026-02-17,Anjali,Delhi,Jeans,Clothing,2,Cash on Delivery,2.0
+ORD1029,2026-02-18,Arjun,Kolkata,Cookbook,Books,1,Credit Card,3.0
+ORD1060,2026-02-19,Rahul,Delhi,Mixer Grinder,Home,1,Credit Card,5.0
+ORD1036,2026-02-20,Amit,Hyderabad,Laptop,Electronics,5,Net Banking,3.0
+ORD1136,2026-02-21,Pooja,Delhi,Notebook,Stationery,5,UPI,5.0
+ORD1190,2026-02-21,Sanjay,Chennai,Mixer Grinder,Home,4,UPI,2.0
+ORD1082,2026-02-22,Rahul,Bengaluru,Sneakers,Footwear,1,Debit Card,5.0
+ORD1053,2026-02-22,Karan,Kolkata,Laptop,Electronics,4,Cash on Delivery,4.0
+ORD1062,2026-02-23,Karan,Pune,Novel,Books,1,Debit Card,2.0
+ORD1037,2026-02-24,Rohan,Chennai,Headphones,Electronics,4,Net Banking,4.0
+ORD1030,2026-02-28,Sanjay,Chennai,Mixer Grinder,Home,4,UPI,4.0
+ORD1155,2026-03-03,Rohan,Delhi,Pen Set,Stationery,4,Cash on Delivery,4.0
+ORD1113,2026-03-03,Rohan,Mumbai,Smartphone,Electronics,2,UPI,4.0
+ORD1133,2026-03-04,Karan,Pune,Water Bottle,Home,3,Cash on Delivery,4.0
+ORD1098,2026-03-04,Anjali,Delhi,Pen Set,Stationery,3,Cash on Delivery,5.0
+ORD1091,2026-03-06,Aarav,Hyderabad,Water Bottle,Home,2,Net Banking,5.0
+ORD1152,2026-03-07,Vikram,Kolkata,Notebook,Stationery,1,Net Banking,2.0
+ORD1005,2026-03-13,Aarav,Delhi,Jeans,Clothing,5,Net Banking,3.0
+ORD1059,2026-03-22,Rahul,Chennai,Smartphone,Electronics,1,Credit Card,5.0
+ORD1196,2026-03-22,Meera,Chennai,Laptop,Electronics,1,Cash on Delivery,1.0
+ORD1100,2026-03-22,Sneha,Delhi,Jeans,Clothing,4,Net Banking,3.0
+ORD1150,2026-03-27,Sanjay,Hyderabad,Water Bottle,Home,1,UPI,5.0
+ORD1012,2026-03-29,Divya,Hyderabad,Cookbook,Books,4,Credit Card,2.0
+ORD1047,2026-03-30,Sneha,Hyderabad,Notebook,Stationery,1,Net Banking,5.0
+ORD1055,2026-04-02,Meera,Delhi,Pen Set,Stationery,5,UPI,5.0
+ORD1137,2026-04-06,Anjali,Jaipur,Sneakers,Footwear,2,Credit Card,
+ORD1185,2026-04-06,Aarav,Jaipur,Water Bottle,Home,2,UPI,4.0
+ORD1116,2026-04-09,Sneha,Jaipur,Cookbook,Books,5,Debit Card,3.0
+ORD1013,2026-04-10,Anjali,Jaipur,Mixer Grinder,Home,5,Debit Card,4.0
+ORD1194,2026-04-11,Meera,Chennai,Sneakers,Footwear,3,UPI,3.0
+ORD1121,2026-04-11,Vikram,Jaipur,Notebook,Stationery,1,Debit Card,4.0
+ORD1001,2026-04-13,Neha,Delhi,Novel,Books,1,Cash on Delivery,5.0
+ORD1008,2026-04-13,Pooja,Jaipur,Headphones,Electronics,1,Net Banking,3.0
+ORD1063,2026-04-16,Sanjay,Hyderabad,Water Bottle,Home,5,Credit Card,5.0
+ORD1004,2026-04-17,Vikram,Delhi,Cookbook,Books,3,Debit Card,2.0
+ORD1159,2026-04-18,Aarav,Pune,Laptop,Electronics,5,Debit Card,4.0
+ORD1198,2026-04-23,Sanjay,Bengaluru,Sneakers,Footwear,5,Credit Card,4.0
+ORD1195,2026-04-23,Pooja,Jaipur,Pen Set,Stationery,1,Net Banking,3.0
+ORD1193,2026-04-23,Rohan,Bengaluru,Water Bottle,Home,4,Credit Card,5.0
+ORD1188,2026-04-23,Rahul,Delhi,Sneakers,Footwear,2,Cash on Delivery,4.0
+ORD1171,2026-04-26,Meera,Delhi,Headphones,Electronics,1,Cash on Delivery,4.0
+ORD1170,2026-05-01,Vikram,Chennai,Notebook,Stationery,1,Net Banking,3.0
+ORD1009,2026-05-02,Priya,Mumbai,Cookbook,Books,1,UPI,3.0
+ORD1164,2026-05-08,Pooja,Kolkata,Mixer Grinder,Home,4,Net Banking,4.0
+ORD1096,2026-05-09,Meera,Bengaluru,T-Shirt,Clothing,5,Credit Card,4.0
+ORD1200,2026-05-10,Karan,Mumbai,T-Shirt,Clothing,5,Debit Card,5.0
+ORD1015,2026-05-11,Sneha,Kolkata,Water Bottle,Home,4,Net Banking,5.0
+ORD1122,2026-05-11,Sneha,Kolkata,Novel,Books,1,Debit Card,3.0
+ORD1040,2026-05-11,Arjun,Pune,Sneakers,Footwear,5,Net Banking,4.0
+ORD1156,2026-05-14,Sneha,Delhi,Mixer Grinder,Home,5,Credit Card,4.0
+ORD1107,2026-05-15,Amit,Mumbai,Laptop,Electronics,5,Debit Card,5.0
+ORD1042,2026-05-15,Rohan,Delhi,Headphones,Electronics,4,Net Banking,4.0
+ORD1097,2026-05-16,Sneha,Chennai,Headphones,Electronics,3,UPI,4.0
+ORD1175,2026-05-17,Vikram,Delhi,Cookbook,Books,1,Credit Card,4.0
+ORD1099,2026-05-19,Meera,Pune,Notebook,Stationery,2,Cash on Delivery,5.0
+ORD1141,2026-05-23,Anjali,Mumbai,Pen Set,Stationery,4,Credit Card,3.0
+ORD1016,2026-05-30,Karan,Delhi,Notebook,Stationery,2,UPI,2.0
+ORD1182,2026-06-01,Amit,Kolkata,Jeans,Clothing,2,Cash on Delivery,3.0
+ORD1014,2026-06-01,Karan,Pune,Smartphone,Electronics,5,Net Banking,4.0
+ORD1088,2026-06-06,Meera,Delhi,Novel,Books,1,Credit Card,5.0
+ORD1146,2026-06-09,Vikram,Pune,Novel,Books,5,UPI,5.0
+ORD1184,2026-06-09,Karan,Jaipur,Mixer Grinder,Home,4,Debit Card,3.0
+ORD1023,2026-06-10,Meera,Kolkata,Water Bottle,Home,5,UPI,4.0
+ORD1069,2026-06-11,Divya,Kolkata,Laptop,Electronics,5,UPI,3.0
+ORD1101,2026-06-12,Pooja,Kolkata,Novel,Books,1,Credit Card,
+ORD1177,2026-06-14,Rohan,Delhi,Mixer Grinder,Home,4,UPI,4.0
+ORD1045,2026-06-16,Sanjay,Pune,Smartphone,Electronics,1,Debit Card,5.0
+ORD1031,2026-06-19,Aarav,Mumbai,Notebook,Stationery,2,Debit Card,4.0
+ORD1153,2026-06-19,Neha,Chennai,Notebook,Stationery,5,Cash on Delivery,5.0
+ORD1142,2026-06-20,Meera,Kolkata,Smartphone,Electronics,5,UPI,4.0
+ORD1117,2026-06-21,Aarav,Hyderabad,Sneakers,Footwear,3,Net Banking,5.0
+ORD1181,2026-06-21,Sanjay,Kolkata,Novel,Books,5,UPI,4.0
+ORD1035,2026-06-24,Anjali,Jaipur,Jeans,Clothing,3,UPI,4.0
+ORD1132,2026-06-28,Anjali,Kolkata,Cookbook,Books,2,UPI,4.0
+ORD1187,2026-06-29,Priya,Pune,Headphones,Electronics,4,Credit Card,5.0
+ORD1148,2026-07-06,Aarav,Hyderabad,Novel,Books,1,Cash on Delivery,4.0
+ORD1197,2026-07-06,Priya,Delhi,Smartphone,Electronics,1,Credit Card,4.0
+ORD1032,2026-07-07,Rahul,Jaipur,T-Shirt,Clothing,5,UPI,4.0
+ORD1086,2026-07-07,Rohan,Jaipur,Jeans,Clothing,4,UPI,4.0
+ORD1006,2026-07-08,Aarav,Delhi,T-Shirt,Clothing,4,Credit Card,3.0
+ORD1034,2026-07-09,Arjun,Hyderabad,Water Bottle,Home,5,Cash on Delivery,2.0
+ORD1076,2026-07-09,Pooja,Hyderabad,Notebook,Stationery,3,Cash on Delivery,4.0
+ORD1167,2026-07-09,Rohan,Delhi,Sneakers,Footwear,4,Debit Card,4.0
+ORD1066,2026-07-10,Rohan,Kolkata,T-Shirt,Clothing,1,Cash on Delivery,3.0
+ORD1021,2026-07-11,Sanjay,Mumbai,T-Shirt,Clothing,1,Net Banking,3.0
+ORD1174,2026-07-17,Pooja,Delhi,Cookbook,Books,3,UPI,4.0
+ORD1108,2026-07-20,Priya,Chennai,T-Shirt,Clothing,2,Debit Card,4.0
+ORD1070,2026-07-21,Rahul,Chennai,Novel,Books,1,UPI,3.0
+ORD1058,2026-07-25,Neha,Mumbai,Notebook,Stationery,1,Credit Card,2.0
+ORD1128,2026-07-26,Aarav,Jaipur,Cookbook,Books,5,Net Banking,4.0
+ORD1079,2026-07-27,Vikram,Chennai,Novel,Books,5,Credit Card,4.0
+ORD1078,2026-08-01,Vikram,Jaipur,Pen Set,Stationery,5,Credit Card,4.0
+ORD1118,2026-08-02,Sneha,Hyderabad,T-Shirt,Clothing,5,Credit Card,
+ORD1010,2026-08-03,Vikram,Mumbai,Smartphone,Electronics,2,Credit Card,3.0
+ORD1074,2026-08-03,Priya,Pune,T-Shirt,Clothing,4,Debit Card,4.0
+ORD1114,2026-08-04,Amit,Pune,T-Shirt,Clothing,5,Debit Card,5.0
+ORD1084,2026-08-05,Rohan,Jaipur,T-Shirt,Clothing,3,Cash on Delivery,3.0
+ORD1125,2026-08-06,Karan,Jaipur,Jeans,Clothing,4,Credit Card,5.0
+ORD1067,2026-08-06,Karan,Mumbai,Cookbook,Books,4,Net Banking,5.0
+ORD1138,2026-08-10,Anjali,Bengaluru,T-Shirt,Clothing,4,Net Banking,4.0
+ORD1168,2026-08-13,Neha,Hyderabad,Smartphone,Electronics,1,Debit Card,5.0
+ORD1178,2026-08-13,Neha,Jaipur,Headphones,Electronics,2,UPI,4.0
+ORD1120,2026-08-15,Pooja,Mumbai,Pen Set,Stationery,4,Credit Card,
+ORD1166,2026-08-19,Anjali,Delhi,Novel,Books,3,Credit Card,4.0
+ORD1134,2026-08-19,Anjali,Bengaluru,Notebook,Stationery,3,Credit Card,1.0
+ORD1104,2026-08-19,Rahul,Hyderabad,T-Shirt,Clothing,4,Net Banking,1.0
+ORD1139,2026-08-19,Amit,Kolkata,Headphones,Electronics,2,Debit Card,5.0
+ORD1172,2026-08-21,Amit,Chennai,Pen Set,Stationery,1,Credit Card,3.0
+ORD1186,2026-08-21,Rohan,Jaipur,T-Shirt,Clothing,2,Net Banking,2.0
+ORD1180,2026-08-22,Sneha,Jaipur,Smartphone,Electronics,4,Cash on Delivery,1.0
+ORD1027,2026-08-24,Anjali,Mumbai,Cookbook,Books,2,Net Banking,3.0
+ORD1080,2026-08-25,Arjun,Hyderabad,Sneakers,Footwear,3,Credit Card,4.0
+ORD1140,2026-08-25,Rohan,Hyderabad,Mixer Grinder,Home,4,UPI,5.0
+ORD1135,2026-08-29,Pooja,Chennai,Water Bottle,Home,5,Credit Card,5.0
+ORD1050,2026-08-30,Rahul,Delhi,Sneakers,Footwear,2,Debit Card,5.0
+ORD1149,2026-08-31,Neha,Hyderabad,Notebook,Stationery,4,UPI,2.0
+ORD1038,2026-09-01,Sneha,Bengaluru,Cookbook,Books,1,Debit Card,3.0
+ORD1085,2026-09-09,Rohan,Chennai,Novel,Books,5,UPI,5.0
+ORD1075,2026-09-09,Aarav,Chennai,Smartphone,Electronics,4,Debit Card,5.0
+ORD1026,2026-09-10,Priya,Pune,T-Shirt,Clothing,2,UPI,4.0
+ORD1126,2026-09-12,Rohan,Kolkata,Headphones,Electronics,4,Cash on Delivery,4.0
+ORD1123,2026-09-14,Meera,Kolkata,Pen Set,Stationery,5,Net Banking,4.0
+ORD1018,2026-09-15,Meera,Delhi,Laptop,Electronics,3,Credit Card,5.0
+ORD1173,2026-09-16,Aarav,Pune,Laptop,Electronics,5,UPI,3.0
+ORD1064,2026-09-17,Pooja,Bengaluru,Sneakers,Footwear,3,Cash on Delivery,4.0
+ORD1103,2026-09-18,Pooja,Kolkata,Mixer Grinder,Home,2,Credit Card,5.0
+ORD1056,2026-09-21,Aarav,Delhi,Mixer Grinder,Home,1,Credit Card,5.0
+ORD1051,2026-09-22,Aarav,Pune,Water Bottle,Home,1,Net Banking,4.0
+ORD1191,2026-09-25,Anjali,Jaipur,Mixer Grinder,Home,5,Cash on Delivery,5.0
+ORD1110,2026-09-25,Priya,Mumbai,Sneakers,Footwear,2,Debit Card,2.0
+ORD1071,2026-09-27,Sneha,Chennai,T-Shirt,Clothing,3,Net Banking,5.0
+ORD1033,2026-09-28,Neha,Jaipur,Pen Set,Stationery,2,Net Banking,3.0
+ORD1003,2026-09-28,Karan,Bengaluru,Laptop,Electronics,3,Net Banking,3.0
+ORD1073,2026-09-28,Aarav,Kolkata,Smartphone,Electronics,1,Credit Card,4.0
+ORD1046,2026-10-01,Rohan,Pune,Smartphone,Electronics,3,UPI,
+ORD1022,2026-10-04,Anjali,Jaipur,Mixer Grinder,Home,2,Credit Card,3.0
+ORD1083,2026-10-07,Rahul,Pune,Sneakers,Footwear,4,Credit Card,
+ORD1169,2026-10-10,Rahul,Kolkata,Jeans,Clothing,2,UPI,4.0
+ORD1127,2026-10-10,Aarav,Pune,T-Shirt,Clothing,3,Credit Card,4.0
+ORD1157,2026-10-11,Rohan,Jaipur,Jeans,Clothing,5,Net Banking,4.0
+ORD1151,2026-10-11,Aarav,Chennai,Smartphone,Electronics,1,Debit Card,5.0
+ORD1162,2026-10-13,Pooja,Hyderabad,Smartphone,Electronics,4,Debit Card,4.0
+ORD1102,2026-10-16,Rohan,Delhi,Cookbook,Books,2,Net Banking,3.0
+ORD1115,2026-10-20,Rahul,Delhi,Water Bottle,Home,5,Debit Card,3.0
+ORD1020,2026-10-21,Aarav,Delhi,T-Shirt,Clothing,3,Debit Card,5.0
+ORD1192,2026-10-22,Divya,Jaipur,Laptop,Electronics,1,Debit Card,3.0
+ORD1077,2026-10-23,Neha,Kolkata,Jeans,Clothing,2,Credit Card,
+ORD1090,2026-10-28,Meera,Delhi,Smartphone,Electronics,5,UPI,2.0
+ORD1072,2026-10-31,Neha,Chennai,Jeans,Clothing,4,Net Banking,4.0
+ORD1041,2026-11-03,Sneha,Chennai,Jeans,Clothing,1,Net Banking,2.0
+ORD1179,2026-11-03,Aarav,Mumbai,Mixer Grinder,Home,4,Net Banking,4.0
+ORD1017,2026-11-05,Arjun,Pune,Laptop,Electronics,5,UPI,4.0
+ORD1065,2026-11-06,Divya,Chennai,Water Bottle,Home,3,UPI,5.0
+ORD1024,2026-11-10,Vikram,Chennai,Laptop,Electronics,2,Debit Card,5.0
+ORD1183,2026-11-11,Vikram,Chennai,Novel,Books,4,Credit Card,5.0
+ORD1048,2026-11-12,Karan,Bengaluru,Smartphone,Electronics,3,UPI,3.0
+ORD1176,2026-11-14,Sanjay,Bengaluru,Jeans,Clothing,3,Cash on Delivery,5.0
+ORD1189,2026-11-14,Divya,Mumbai,Headphones,Electronics,4,Credit Card,4.0
+ORD1039,2026-11-16,Neha,Pune,Notebook,Stationery,5,Net Banking,4.0
+ORD1093,2026-11-23,Sneha,Mumbai,Headphones,Electronics,2,Cash on Delivery,4.0
+ORD1147,2026-11-23,Pooja,Mumbai,Headphones,Electronics,4,Credit Card,5.0
+ORD1109,2026-11-24,Pooja,Kolkata,Laptop,Electronics,1,UPI,5.0
+ORD1044,2026-11-25,Rohan,Jaipur,Sneakers,Footwear,5,Credit Card,
+ORD1163,2026-11-27,Amit,Hyderabad,Novel,Books,5,Cash on Delivery,4.0
+ORD1011,2026-11-27,Neha,Bengaluru,Novel,Books,3,Credit Card,5.0
+ORD1081,2026-12-04,Karan,Pune,Headphones,Electronics,4,Debit Card,4.0
+ORD1054,2026-12-06,Priya,Hyderabad,Cookbook,Books,1,UPI,4.0
+ORD1161,2026-12-06,Neha,Mumbai,Cookbook,Books,3,Debit Card,1.0
+ORD1019,2026-12-10,Arjun,Bengaluru,Smartphone,Electronics,2,UPI,5.0
+ORD1095,2026-12-10,Aarav,Pune,Cookbook,Books,3,UPI,5.0
+ORD1092,2026-12-11,Meera,Bengaluru,Novel,Books,2,Net Banking,4.0
+ORD1028,2026-12-11,Anjali,Chennai,Novel,Books,3,UPI,5.0
+ORD1052,2026-12-12,Meera,Hyderabad,Jeans,Clothing,5,Net Banking,4.0
+ORD1130,2026-12-12,Arjun,Kolkata,Mixer Grinder,Home,3,UPI,3.0
+ORD1165,2026-12-14,Vikram,Pune,Jeans,Clothing,3,Credit Card,5.0
+ORD1002,2026-12-15,Anjali,Pune,Smartphone,Electronics,5,Net Banking,4.0
