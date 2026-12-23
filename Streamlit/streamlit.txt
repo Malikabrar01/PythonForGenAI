@@ -1,8 +1,0 @@
-what is streamlit?
-
-
-
-How to use:
-step1:- setup myenv 
-step2:-install streamlit and import
-step3:- run ur file using [streamlit run streamlito1.py]
